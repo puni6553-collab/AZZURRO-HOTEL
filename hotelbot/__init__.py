@@ -1,0 +1,1 @@
+"""Azzurro hotel autopilot package."""
